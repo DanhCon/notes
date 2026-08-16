@@ -1,0 +1,1 @@
+1 lỗi gặp phải là lỗi git push lên git hub bị lỗi không push lên được phải chuyển sang "bắt buộc ", " force ", và nhớ lại là mình sài ssh chứ không phải là htpp , ssh cài đặt sẳn rồi h chỉ việc sài thôi
