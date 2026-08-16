@@ -1,2 +1,1 @@
-Thắng 2: học Ros2 từ cơ bả va cmaken"
-
+ke hoach mơis là xóa hết viết lại cái mới
